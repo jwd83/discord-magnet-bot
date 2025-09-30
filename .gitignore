@@ -1,0 +1,225 @@
+# === Python ===
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# === Virtual Environments ===
+# UV virtual environment
+.venv/
+venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# === UV Specific ===
+# UV cache (usually global, but just in case)
+.uv/
+uv.lock
+
+# === Environment Variables ===
+.env
+.env.local
+.env.*.local
+
+# === IDE and Editors ===
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.swp
+*.swo
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*~
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# === OS Generated Files ===
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# === Discord Bot Specific ===
+# Log files
+*.log
+bot.log*
+logs/
+
+# Downloaded files
+downloads/
+temp_downloads/
+
+# Config files with secrets (if you use them)
+config.json
+secrets.json
+.secrets
+token.txt
+api_keys.txt
+
+# Database files (if you add database functionality later)
+*.db
+*.sqlite
+*.sqlite3
+
+# === Development and Testing ===
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Profiling
+*.prof
+
+# === Backup Files ===
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+
+# === Node.js (if you add any JS tools) ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Security ===
+# Never commit these patterns (but allow examples/templates)
+*password*
+*secret*
+*token*
+*key*
+*api*
+!*example*
+!*template*
+!*sample*
+
+# === Project Specific ===
+# Ignore any personal notes
+notes.txt
+NOTES.md
+todo.txt
+TODO.md
+
+# Ignore any test files you might create
+test_*.py
+*_test.py
+scratch.py
+debug.py

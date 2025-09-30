@@ -1,0 +1,27 @@
+[project]
+name = "dabu"
+version = "0.1.0"
+description = "A Discord bot that processes magnet links using Alldebrid API for automated downloads"
+
+requires-python = ">=3.8"
+dependencies = [
+    "discord.py>=2.3.0",
+    "aiohttp>=3.8.0", 
+    "aiofiles>=23.0.0",
+    "requests>=2.28.0"
+]
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+dabu = "dabu.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dabu"]
